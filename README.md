@@ -26,14 +26,6 @@ The SQL scripts in this repository solve key business questions, including:
 
 ---
 
-## Core SQL Techniques Demonstrated
-* **Joins & Aggregations:** Utilizing `INNER JOIN`, `LEFT JOIN`, `GROUP BY`, and aggregate functions (`COUNT`, `SUM`, `AVG`).
-* **Data Filtering:** Applying conditional logic using `WHERE`, `HAVING`, and `CASE WHEN`.
-* **Advanced Analytics:** Implementing **Common Table Expressions (CTEs)** and **Window Functions** (`RANK()`, `DENSE_RANK()`) to isolate top-performing markets.
-* **Data Typcasting & Formatting:** Rounding values and casting data types for clean, presentation-ready reporting.
-
----
-
 ## Final Recommendations & Insights
 Based on the data analysis, the top three recommended cities for Monday Coffee's next expansion phase are:
 
@@ -42,14 +34,3 @@ Based on the data analysis, the top three recommended cities for Monday Coffee's
 3. **Chennai:** Provides an excellent **strategic balance** of strong consumer demand and highly affordable commercial rent rates.
 
 ---
-
-## How to Use This Repository
-1. **Database Setup:** Run the schema creation script provided in the `/database` directory to set up the tables in your local PostgreSQL or MySQL instance.
-2. **Data Import:** Import the raw datasets (`.csv` format) into their respective tables using the standard import wizard or `COPY` command.
-3. **Run Queries:** Execute the sequential problem-solving script located in `analysis_queries.sql` to replicate the business analysis.
-
----
-
-### Acknowledgments
-* Project inspired by and structured around the [Zero Analyst](https://www.youtube.com/watch?v=ZZEP4ZRnDaU&list=PLuCTRl2rPt4YqUlRoomXnKm1ef8CA2H75) SQL Portfolio Series. 
-* Datasets originally sourced from the [Monday Coffee Sales Analysis](https://github.com/najirh/Monday-Coffee-Sales-Analysis) repository.
